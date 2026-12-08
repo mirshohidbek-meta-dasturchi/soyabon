@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RAINORA — premium soyabonlar internet-do‘koni</title>
+<meta name="description" content="RAINORA: erkaklar, ayollar va bolalar uchun zamonaviy, sifatli soyabonlar. Toshkent va O‘zbekiston bo‘ylab yetkazib berish.">
+<meta property="og:title" content="RAINORA — yomg‘irda ham uslubingizni saqlang">
+<meta property="og:image" content="images/u19.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sky" aria-hidden="true"><div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div><canvas id="rain"></canvas></div>
+
+<header class="nav" id="top">
+  <a href="#home" class="logo" aria-label="RAINORA"><svg viewBox="0 0 32 32" width="28" height="28"><path d="M3 16a13 13 0 0 1 26 0z" fill="currentColor"/><path d="M16 16v9a3 3 0 0 1-6 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>RAINORA</a>
+  <nav class="links" id="links">
+    <a href="#home" data-i="home"></a><a href="#shop" data-cat="all" data-i="all"></a>
+    <a href="#shop" data-cat="men" data-i="men"></a><a href="#shop" data-cat="women" data-i="women"></a>
+    <a href="#shop" data-cat="kids" data-i="kids"></a><a href="#sale" data-i="sales"></a>
+    <a href="#about" data-i="about"></a><a href="#contact" data-i="contact"></a>
+  </nav>
+  <div class="tools">
+    <button class="ic" id="searchBtn" data-ia="search">🔍</button>
+    <select id="lang" aria-label="Til / Language"><option value="uz">🇺🇿 UZ</option><option value="en">🇬🇧 EN</option><option value="ru">🇷🇺 RU</option></select>
+    <button class="ic" id="themeBtn" data-ia="theme">🌙</button>
+    <button class="ic" id="profileBtn" data-ia="profile">👤</button>
+    <button class="ic cartic" id="cartBtn" data-ia="cart">🛒<span id="cartCount">0</span></button>
+    <button class="ic burger" id="burger" data-ia="menu" aria-expanded="false">☰</button>
+  </div>
+  <div class="searchbar" id="searchbar" hidden><input id="q" type="search" data-ip="searchPh"></div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-txt">
+    <h1 data-i="heroT"></h1>
+    <p data-i="heroS"></p>
+    <div class="row"><a href="#shop" class="btn" data-i="buy"></a><a href="#best" class="btn ghost" data-i="view"></a></div>
+  </div>
+  <div class="hero-img"><img src="images/u19.jpg" alt="Rainora Gentleman Wood" width="560" height="560" fetchpriority="high"></div>
+</section>
+
+<section id="best" class="sec"><h2 data-i="bestT"></h2><div class="grid" id="bestGrid"></div></section>
+<section id="new" class="sec"><h2 data-i="newT"></h2><div class="grid" id="newGrid"></div></section>
+<section id="sale" class="sec"><h2 data-i="saleT"></h2><div class="grid" id="saleGrid"></div></section>
+
+<section id="shop" class="sec">
+  <h2 data-i="shopT"></h2>
+  <div class="filters">
+    <select id="fCat"><option value="all" data-i="all"></option><option value="men" data-i="men"></option><option value="women" data-i="women"></option><option value="kids" data-i="kids"></option><option value="garden" data-i="garden"></option></select>
+    <select id="fType"></select><select id="fColor"></select>
+    <select id="fPrice"><option value="all" data-i="anyPrice"></option><option value="0-120000">≤ 120 000</option><option value="120000-200000">120 000 – 200 000</option><option value="200000-99999999">≥ 200 000</option></select>
+    <select id="sort"><option value="pop" data-i="sPop"></option><option value="asc" data-i="sAsc"></option><option value="desc" data-i="sDesc"></option><option value="name" data-i="sName"></option></select>
+    <span id="found" class="muted"></span>
+  </div>
+  <div class="grid" id="shopGrid"></div>
+</section>
+
+<section id="reviews" class="sec"><h2 data-i="revT"></h2><div class="reviews" id="revList"></div></section>
+<section id="about" class="sec split"><div><h2 data-i="about"></h2><p data-i="aboutP"></p></div><img src="images/u33.jpg" alt="Rainora Tropic Art" loading="lazy" width="400" height="400"></section>
+<section id="delivery" class="sec"><h2 data-i="delT"></h2><p data-i="delP"></p></section>
+<section id="faq" class="sec"><h2 data-i="faqT"></h2><div id="faqList"></div></section>
+<section id="contact" class="sec"><h2 data-i="contact"></h2>
+  <p>📞 <a href="tel:+998901234567">+998 90 123 45 67</a> &nbsp; ✉️ <a href="mailto:info@rainora.uz">info@rainora.uz</a></p>
+  <p data-i="addr"></p></section>
+</main>
+
+<footer class="foot"><div><b>RAINORA</b><p data-i="footP"></p></div>
+  <div><a href="#shop" data-i="all"></a><a href="#delivery" data-i="delT"></a><a href="#faq" data-i="faqT"></a></div>
+  <p class="muted">© 2026 RAINORA. <span data-i="rights"></span></p></footer>
+
+<!-- Savatcha -->
+<aside class="drawer" id="cart" aria-hidden="true"><div class="dhead"><h3 data-i="cart"></h3><button class="ic x" data-close>✕</button></div>
+  <div id="cartItems"></div><div class="dfoot"><p><span data-i="total"></span>: <b id="cartTotal">0</b></p><button class="btn full" id="checkoutBtn" data-i="checkout"></button></div></aside>
+
+<div class="modal" id="modal" hidden><div class="box" role="dialog" aria-modal="true"><button class="ic x" data-close>✕</button><div id="modalBody"></div></div></div>
+<div class="toast" id="toast" role="status"></div>
+<div class="overlay" id="overlay" hidden></div>
+
+<script src="assets/products.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

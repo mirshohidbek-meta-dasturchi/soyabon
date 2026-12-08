@@ -1,0 +1,4 @@
+{
+  "functions": { "api/order.js": { "maxDuration": 10, "includeFiles": "{assets,lib}/**" } },
+  "headers": [{ "source": "/images/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }] }]
+}
